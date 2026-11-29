@@ -230,6 +230,7 @@ Solutions to LeetCode daily challenges and problem sets in Java.
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/explainedbychhavi/leetcode-daily-challenge-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/explainedbychhavi/leetcode-daily-challenge-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/explainedbychhavi/leetcode-daily-challenge-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
@@ -251,4 +252,8 @@ Solutions to LeetCode daily challenges and problem sets in Java.
 |  |
 | ------- |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/explainedbychhavi/leetcode-daily-challenge-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/explainedbychhavi/leetcode-daily-challenge-solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
